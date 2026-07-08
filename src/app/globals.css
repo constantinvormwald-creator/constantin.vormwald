@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #fbf7ef;
+  color: #25241f;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: Georgia, ui-serif, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background:
+    linear-gradient(90deg, rgba(216, 203, 184, 0.24) 1px, transparent 1px),
+    linear-gradient(180deg, rgba(216, 203, 184, 0.18) 1px, transparent 1px),
+    #fbf7ef;
+  background-size: 48px 48px, 48px 48px, auto;
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #33483a;
+  color: #fbf7ef;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #a96853;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 100;
+  transform: translateY(-150%);
+  border-radius: 999px;
+  background: #25241f;
+  color: #fbf7ef;
+  padding: 0.75rem 1rem;
+  transition: transform 150ms ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.urban-rule {
+  background:
+    linear-gradient(90deg, transparent, rgba(51, 72, 58, 0.3), transparent),
+    linear-gradient(90deg, rgba(169, 104, 83, 0.18), transparent 28%);
+}
+
+.portrait-placeholder {
+  background:
+    radial-gradient(circle at 50% 32%, rgba(251, 247, 239, 0.98) 0 13%, transparent 13.5%),
+    radial-gradient(circle at 50% 85%, rgba(251, 247, 239, 0.92) 0 30%, transparent 30.5%),
+    linear-gradient(135deg, rgba(51, 72, 58, 0.9), rgba(95, 109, 85, 0.86) 42%, rgba(169, 104, 83, 0.84));
+}
